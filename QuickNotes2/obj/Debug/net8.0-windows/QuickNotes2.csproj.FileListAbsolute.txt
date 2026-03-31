@@ -1,0 +1,16 @@
+C:\Users\gst_user\source\repos\QuickNotes2\bin\Debug\net8.0-windows\QuickNotes2.exe
+C:\Users\gst_user\source\repos\QuickNotes2\bin\Debug\net8.0-windows\QuickNotes2.deps.json
+C:\Users\gst_user\source\repos\QuickNotes2\bin\Debug\net8.0-windows\QuickNotes2.runtimeconfig.json
+C:\Users\gst_user\source\repos\QuickNotes2\bin\Debug\net8.0-windows\QuickNotes2.dll
+C:\Users\gst_user\source\repos\QuickNotes2\bin\Debug\net8.0-windows\QuickNotes2.pdb
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.Form1.resources
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.csproj.GenerateResource.cache
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.AssemblyInfoInputs.cache
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.AssemblyInfo.cs
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.csproj.CoreCompileInputs.cache
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.dll
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\refint\QuickNotes2.dll
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.pdb
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\QuickNotes2.genruntimeconfig.cache
+C:\Users\gst_user\source\repos\QuickNotes2\obj\Debug\net8.0-windows\ref\QuickNotes2.dll
