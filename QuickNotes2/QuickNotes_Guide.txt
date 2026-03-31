@@ -1,0 +1,15 @@
+On starting the application, you will get a small black window
+You can type what ever you want in it and you can also paste images
+
+Main features:
+  1. It stays on top of other applications, until it is minimised
+  2. Automatically copies the data when exiting the application
+  3. Dark theme makes you feel comfortable
+  4. To maintain equal space between the characters, Courier New font is used
+  5. Easy keyboard shortcuts for many of its functionalities
+
+Shortcuts and Functionalities:
+  1. Esc -> To minimise the window
+  2. F11 -> To maximise the window
+  3. F5  -> To reset the window size
+  4. F4  -> To copy the contents to clipboard and exit the application
